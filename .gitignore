@@ -1,0 +1,14 @@
+# ⚠️ PROTECTION PII — ne jamais committer :
+# Le coffre d'anonymisation et toutes les données locales
+.pi/
+# Documents de travail (originaux, anonymisés, restaurés)
+*.pdf
+*.anon.*
+*.restored.*
+
+# Dépendances (liens symboliques vers l'installation globale de pi)
+node_modules/
+
+# Système / outils
+.DS_Store
+.claude/
